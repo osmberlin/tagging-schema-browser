@@ -60,7 +60,7 @@
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/typography": "^0.5.19",
     "@types/babel__core": "^7.20.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.7",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
@@ -69,15 +69,15 @@
     "browserslist-to-esbuild": "^2.1.1",
     "eslint-plugin-compat": "^7.0.2",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "oxlint-config-react-hooks-js": "^1.1.4",
     "oxlint-tsgolint": "^0.24.0",
     "postcss": "^8.5.33",
     "tailwindcss": "^4.3.3",
     "typescript": "7.0.2",
     "vite": "^8.3.8",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   },
   "optionalDependencies": {
     "@typescript/typescript-darwin-arm64": "7.0.2",
