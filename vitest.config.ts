@@ -34,6 +34,9 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
+    // vitest 5.1.1 forks workers call child.channel.unref(), which Bun's child_process lacks
+    // (workers hang). Threads work under Bun; revisit once Bun implements it.
+    pool: 'threads',
     include: ['src/**/*.test.ts', '.github/**/*.test.ts'],
   },
 })
