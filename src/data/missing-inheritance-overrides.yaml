@@ -598,11 +598,6 @@ presets:
       parentId: playground
       missedFieldIds:
         - material
-  playground/swing:
-    fields:
-      parentId: playground
-      missedFieldIds:
-        - playground/theme
   waterway/milestone:
     fields:
       parentId: waterway
