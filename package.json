@@ -29,7 +29,7 @@
   "dependencies": {
     "@enzet/roentgen": "^0.16.0",
     "@floating-ui/react": "^0.27.20",
-    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.2",
     "@fontsource-variable/lexend": "^5.3.1",
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
